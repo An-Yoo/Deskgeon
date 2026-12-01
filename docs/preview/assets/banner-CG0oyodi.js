@@ -1,0 +1,1 @@
+import"./index-Cb5Wq_GS.js";import"./env-C8vyLW2w.js";function e(){}export{e as initBanner};
